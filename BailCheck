@@ -1,0 +1,37 @@
+index.html
+| File name: index.html      |
+|                            |
+| [GitHub text editor here]  |
+|                            |
+| [Commit new file button]   |
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BailCheck</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="manifest" href="manifest.json">
+</head>
+<body>
+  <div id="app">
+    <header>
+      <h1>BailCheck</h1>
+    </header>
+    <main>
+      <div class="next-checkin-card">
+        <h2>Next Check-In:</h2>
+        <p id="next-date">Loading...</p>
+        <p id="countdown">Calculating...</p>
+        <p id="status">Status: Loading...</p>
+        <button id="checkin-btn">CHECK IN NOW</button>
+      </div>
+      <div id="camera-container" style="display:none;">
+        <video id="camera-preview" autoplay></video>
+        <button id="capture-btn">Take Selfie</button>
+      </div>
+    </main>
+  </div>
+  <script src="main.js"></script>
+</body>
+</html>
